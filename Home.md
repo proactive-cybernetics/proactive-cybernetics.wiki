@@ -1,6 +1,4 @@
-Welcome to the proactive-cybernetics wiki!
-
-雑多な話題に関する書き散らしWikiにする予定
+ここは雑多な話題に関するメモです。
 
 ## 資格とか
 
