@@ -96,6 +96,8 @@
 
 # Webシステム
 
+* 体系的に学ぶ 安全なWebアプリケーションの作り方 [Amazon](https://www.amazon.co.jp/dp/B07DVY4H3M/)
+
 ## HTML・CSS
 
 ## Webフレームワーク
@@ -103,6 +105,10 @@
 # リアルタイム・組み込みシステム
 
 ## リアルタイムOS
+
+* SuperHで学ぶμITRON仕様OS - リアルタイムOSの動作原理と実装法がわかる [Amazon](https://www.amazon.co.jp/dp/4885549035/)
+
+* 12ステップで作る組込みOS自作入門 [Amazon](https://www.amazon.co.jp/dp/4877832394/)
 
 # データサイエンス・機械学習
 
