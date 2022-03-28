@@ -60,6 +60,8 @@
 
 # オペレーティングシステム
 
+* オペレーティングシステム - 設計と理論及びMINIXによる実装
+
 ## UNIX
 
 * 詳解UNIXプログラミング 第3版 [Amazon](https://www.amazon.co.jp/dp/B00KRB9U8K/)
@@ -81,6 +83,8 @@
 # アルゴリズム
 
 * 定本 Cプログラマのためのアルゴリズムとデータ構造 [Amazon](https://www.amazon.co.jp/dp/4797304952/)
+
+* The Art of Computer Programming
 
 # 情報セキュリティ
 
