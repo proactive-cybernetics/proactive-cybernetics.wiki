@@ -72,6 +72,12 @@
 
 ## Windows
 
+* Windows Server2019 パーフェクトマスター
+
+# 仮想化
+
+* プログラマのためのDocker教科書
+
 # アルゴリズム
 
 * 定本 Cプログラマのためのアルゴリズムとデータ構造 [Amazon](https://www.amazon.co.jp/dp/4797304952/)
@@ -104,6 +110,8 @@
 
 # リアルタイム・組み込みシステム
 
+* テスト駆動開発による組み込みプログラミング
+
 ## リアルタイムOS
 
 * SuperHで学ぶμITRON仕様OS - リアルタイムOSの動作原理と実装法がわかる [Amazon](https://www.amazon.co.jp/dp/4885549035/)
@@ -117,6 +125,8 @@
 * Python 実践データ分析100本ノック [Amazon](https://www.amazon.co.jp/dp/B07ZSGSN9S/)
 
 * ゼロから作るDeep Learning [Amazon](https://www.amazon.co.jp/dp/4873117585/)
+
+* 集合知プログラミング
 
 # マルチメディア・ゲーム
 
