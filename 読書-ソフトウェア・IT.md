@@ -6,13 +6,17 @@
 
 * コンピュータの構成と設計 MIPS Edition 第6版 (下)
 
-# プログラミング論
+# ソフトウェア設計・プログラミング
 
 * CODE COMPLETE 第2版 (上)
 
 * CODE COMPLETE 第2版 (下)
 
 * リーダブルコード
+
+## デザインパターン
+
+* PHPによるデザインパターン入門 [Amazon](https://www.amazon.co.jp/dp/4798015164/)
 
 # プログラミング言語
 
