@@ -1,0 +1,16 @@
+
+ここにいろいろある
+
+https://api.app-rox.com/
+
+## 地図
+
+GoogleマップAPI : 住所(文字列)から近辺の地図を呼び出せる
+
+
+
+## AWS AIサービス
+
+音声・画像認識からレコメンドまで..だけじゃない。本当にいろいろある
+
+https://aws.amazon.com/jp/machine-learning/ai-services/
