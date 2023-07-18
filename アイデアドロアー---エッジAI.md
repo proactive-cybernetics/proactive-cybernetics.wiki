@@ -14,3 +14,11 @@ https://iothonpo.com/sipeed-maix-lineup/
 
 必要な回路を多数用意でき、電力効率が良い。
 ただし高クロック化は困難
+
+日本では [ACRi](https://www.acri.c.titech.ac.jp/wp/) などで研究が進められている...
+
+FPGAサプライヤーの2大巨頭は、パソコンのCPU(x86/x64)を開発している2社でもある
+
+* [Intel FPGA](https://www.intel.co.jp/content/www/jp/ja/products/details/fpga.html)
+
+* [AMD Xilinx FPGA](https://japan.xilinx.com/products/silicon-devices/fpga.html)
