@@ -5,9 +5,8 @@ https://api.app-rox.com/
 
 ## 地図
 
-GoogleマップAPI : 住所(文字列)から近辺の地図を呼び出せる
-
-
+* Googleマップ : APIと少し違うが、住所(文字列)から近辺の地図を呼び出せる
+  * https://www.google.co.jp/maps?q= の後に任意の文字列を付けるだけ
 
 ## AWS AIサービス
 
