@@ -121,6 +121,14 @@
 
 * 達人に学ぶDB設計 徹底指南書 [出版社](https://www.shoeisha.co.jp/book/detail/9784798124704)
 
+* トランザクション処理 - 概念と技法 [Amazon](https://www.amazon.co.jp/dp/4822281027/)
+
+* [MySQL 8.0 リファレンスマニュアル](https://dev.mysql.com/doc/refman/8.0/ja/) - チュートリアルあり
+
+* [MongoDB Documentation](https://www.mongodb.com/docs/)
+
+* [Introduction to Redis](https://redis.io/docs/about/)
+
 # Webシステム
 
 * 体系的に学ぶ 安全なWebアプリケーションの作り方 [Amazon](https://www.amazon.co.jp/dp/B07DVY4H3M/)
@@ -185,10 +193,16 @@
 
 ## 3Dモデリング
 
-* 入門Blender 2.9 - ゼロから始める3D制作
+* 入門Blender - ゼロから始める3D制作 [出版社](https://www.shuwasystem.co.jp/book/9784798064581.html)
 
 ## ゲームエンジン
 
-* Unity2021入門 - 最新開発環境による簡単3D&amp;2Dゲーム制作
+* Unity2021入門 - 最新開発環境による簡単3D&amp;2Dゲーム制作 [出版社](https://www.sbcr.jp/product/4815610982/)
 
-* ステップアップUnity
+* ステップアップUnity [出版社](https://gihyo.jp/book/2021/978-4-297-11927-0)
+
+# 量子情報
+
+* 量子コンピュータと量子通信 [出版社](https://shop.ohmsha.co.jp/shopdetail/000000006441/)
+
+* みんなの量子コンピュータ [出版社](https://www.shoeisha.co.jp/book/detail/9784798163574)
