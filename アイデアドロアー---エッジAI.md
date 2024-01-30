@@ -22,3 +22,11 @@ FPGAサプライヤーの2大巨頭は、パソコンのCPU(x86/x64)を開発し
 * [Intel FPGA](https://www.intel.co.jp/content/www/jp/ja/products/details/fpga.html)
 
 * [AMD Xilinx FPGA](https://japan.xilinx.com/products/silicon-devices/fpga.html)
+
+## 年甲斐もなくLinuxを学びたくなった
+
+* ［試して理解］Linuxのしくみ　―実験と図解で学ぶOS、仮想マシン、コンテナの基礎知識【増補改訂版】https://www.amazon.co.jp/dp/B0BG8J5QJ1/
+
+* Yocto Projectを使ってRaspberry Piで動くディストロを作れる? https://github.com/agherzan/meta-raspberrypi
+
+* なんならエッジでKubernetesを試したい https://qiita.com/ydo/items/944b696d8c44b7380e1a
